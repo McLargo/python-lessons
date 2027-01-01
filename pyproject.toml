@@ -34,7 +34,7 @@ pytest = "^9.2.0"
 pytest-cov = "^7.1.0"
 ipdb = "^0.13.13"
 codespell = "^2.4.3"
-ruff = "^0.16.10"
+ruff = "^0.17.8"
 pyrefly = "^1.4.0"
 
 [build-system]
